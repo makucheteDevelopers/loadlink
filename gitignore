@@ -1,0 +1,15 @@
+# Database (contains user accounts, PIN hashes, loads, offers)
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Secrets / local config
+.env
+*.env
+
+# Python junk
+__pycache__/
+*.py[cod]
+.venv/
+venv/
